@@ -1,2 +1,2 @@
-# api-feature-requests
-Public repository for suggesting new features or improvements to the RVS API
+# GoVo Docs
+Our public repository for suggesting new features and improvements to the GoVo API
